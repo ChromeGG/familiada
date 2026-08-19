@@ -1,3 +1,5 @@
+
+
 # Familiada
 
 [Familiada](https://en.wikipedia.org/wiki/Familiada) is a polish clone of [Family Feud](https://en.wikipedia.org/wiki/Family_Feud) 🙂
@@ -26,7 +28,7 @@ Each package/app is:
 Run the following command to start the development environment:
 
 ```bash
-$ dev
+pnpm run dev
 ```
 
 It will:
